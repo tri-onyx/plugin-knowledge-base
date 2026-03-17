@@ -1,0 +1,5 @@
+{
+  "name": "knowledgebase",
+  "description": "DAG-based knowledge base of verified claims stored as markdown files with YAML frontmatter. Leaf nodes are grounded in external sources; synthesis nodes derive from other nodes. Provides structured access to claims, their dependencies, tags, verification status, and source references.",
+  "version": "0.1.0"
+}
